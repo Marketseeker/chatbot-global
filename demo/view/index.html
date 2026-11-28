@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Private Chatbot Demo | Chatbot Global</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Your private AI receptionist demo, trained on your website.">
+<meta property="og:title" content="Your private chatbot demo | Chatbot Global">
+<meta property="og:description" content="An AI receptionist trained on your website. Ask it what your customers ask.">
+<link rel="icon" type="image/svg+xml" href="/brand_assets/chatbot-global-icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body class="antialiased">
+<header class="border-b border-ink/10 bg-cream-50">
+  <div class="mx-auto flex max-w-3xl items-center justify-between px-5 py-4">
+    <a href="/" class="font-semibold text-ink hover:text-coral-600">Chatbot Global</a>
+    <a href="/get-started/" class="font-semibold text-ink hover:text-coral-600">Get started free</a>
+  </div>
+</header>
+
+<main class="mx-auto max-w-3xl px-5 py-14 sm:py-20">
+  <p class="text-sm font-semibold uppercase tracking-[.2em] text-coral-600">Your private demo</p>
+  <h1 data-demo-title class="font-display mt-4 text-4xl font-semibold sm:text-5xl" style="letter-spacing:-0.03em">Your AI receptionist demo</h1>
+
+  <div data-demo-ready hidden>
+    <p class="mt-5 text-lg text-ink-500">We trained this assistant on the public information on your website. Ask it what your customers ask: your services, your area, a job they need done. The chat is in the bottom-right corner.</p>
+    <button type="button" data-open-chat class="spring lift mt-8 inline-flex items-center justify-center rounded-full bg-ink px-7 py-3.5 text-[15px] font-semibold text-cream-50 shadow-raised hover:bg-ink-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-coral focus-visible:ring-offset-2 focus-visible:ring-offset-cream active:bg-ink">Open the chat</button>
+    <div class="mt-10 rounded-[28px] border border-ink/10 bg-cream-50 p-7 shadow-raised sm:p-9">
+      <h2 class="font-display text-2xl font-semibold">Good to know</h2>
+      <ul class="mt-4 space-y-2 text-ink-500">
+        <li>It only knows what your website says. If something isn't there, it won't guess: it takes the visitor's details so your team can follow up.</li>
+        <li>This is a demo, not your live chatbot. Nothing is installed on your site.</li>
+        <li>On your site, every lead reaches you by instant email, plus a monthly report of what visitors asked.</li>
+      </ul>
+    </div>
+    <p class="mt-10 text-lg">Want it on your website? It's free for up to 25 visitor chats a month.</p>
+    <a href="/get-started/" class="spring lift mt-4 inline-flex items-center justify-center rounded-full bg-coral px-7 py-3.5 text-[15px] font-semibold text-ink shadow-coral hover:bg-coral-600 hover:text-cream-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-cream active:bg-coral-600">Get my free AI receptionist</a>
+  </div>
+
+  <div data-demo-missing hidden>
+    <p class="mt-5 text-lg text-ink-500">We couldn't find this demo. The link may be incomplete, or the demo may have expired. Reply to the email we sent you, or ask for a new one below.</p>
+    <a href="/demo/" class="spring lift mt-8 inline-flex items-center justify-center rounded-full bg-ink px-7 py-3.5 text-[15px] font-semibold text-cream-50 shadow-raised hover:bg-ink-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-coral active:bg-ink">Request a new demo</a>
+  </div>
+
+  <p data-demo-loading class="mt-5 text-lg text-ink-500">Loading your demo&hellip;</p>
+</main>
+
+<footer class="border-t border-ink/10 bg-cream-50 px-5 py-7 text-center text-sm text-ink-500">&copy; 2026 Chatbot Global &middot; <a class="underline" href="/privacy/">Privacy</a> &middot; <a class="underline" href="/terms/">Terms</a></footer>
+
+<script>
+  // Looks up the demo by its private id (?d=...), logs the open in n8n, then loads that demo bot.
+  // ?preview=1 is the owner's own look: the bot loads but the open is not logged.
+  (function () {
+    var q = new URLSearchParams(location.search);
+    var id = (q.get('d') || '').trim().slice(0, 64);
+    var show = function (sel) { document.querySelector(sel).hidden = false; document.querySelector('[data-demo-loading]').hidden = true; };
+    if (!/^[A-Za-z0-9_-]{4,64}$/.test(id)) { show('[data-demo-missing]'); return; }
+    var url = 'https://n8n.chatbotglobal.com/webhook/demo-open?d=' + encodeURIComponent(id) + (q.get('preview') === '1' ? '&preview=1' : '');
+    fetch(url, { method: 'GET' })
+      .then(function (r) { if (!r.ok) throw new Error('not found'); return r.json(); })
+      .then(function (data) {
+        var botId = String(data.botId || '');
+        if (!/^\d+$/.test(botId)) throw new Error('bad bot');
+        if (data.business) document.querySelector('[data-demo-title]').textContent = 'Your AI receptionist demo for ' + data.business;
+        var s = document.createElement('script');
+        s.src = 'https://platform.simplebotinstall.com/w/chat_plugin.js';
+        s.setAttribute('data-bot-id', botId);
+        document.body.appendChild(s);
+        show('[data-demo-ready]');
+        openChat(0);
+      })
+      .catch(function () { show('[data-demo-missing]'); });
+  })();
+
+  // The widget has no public API, so click its launcher inside its shadow root.
+  function openChat(tries) {
+    var host = document.getElementById('widget-chat-host');
+    var sr = host && host.shadowRoot;
+    var launcher = sr && sr.querySelector('.chat-launcher');
+    if (!launcher) { if ((tries || 0) < 40) setTimeout(function () { openChat((tries || 0) + 1); }, 250); return; }
+    if (!sr.querySelector('.chat-window--open')) launcher.click();
+  }
+  document.querySelectorAll('[data-open-chat]').forEach(function (b) {
+    b.addEventListener('click', function (e) { e.preventDefault(); openChat(0); });
+  });
+</script>
+</body>
+</html>
