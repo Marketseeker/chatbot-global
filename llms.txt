@@ -1,0 +1,49 @@
+# Chatbot Global
+
+> Chatbot Global puts a 24/7 AI receptionist on the websites of local service businesses (plumbers, HVAC, roofers, cleaners and more). It answers website visitors using the business's own details, collects their name, phone number and what they need, and emails every lead to the owner. It is free forever, with unlimited visitor chats.
+
+## What it does
+- Answers website visitors at any hour, including nights and weekends, when the owner is on a job.
+- Answers only from the business's approved business details and rules; for custom quotes it takes the visitor's details instead of guessing prices.
+- Emails each new lead to the owner right away.
+- Sends a report every 2 weeks of what visitors asked, including questions the website doesn't answer yet.
+- Setup: we email a one-line code to paste into the website (or forward to the web person). It runs the same day.
+
+## Pricing
+- Free forever, with unlimited visitor chats. No trial, no expiration date, no credit card, no chat limit.
+- Optional Google visibility fixes: we figure out what the site needs, then agree on one flat price per task. No retainers, no contracts.
+
+## Free custom demo
+- Before installing anything, a business can request a free private demo bot trained on its own website: https://chatbotglobal.com/get-started/
+
+## Who it's for
+Local and home service businesses, including:
+- [HVAC](https://chatbotglobal.com/hvac/)
+- [Plumbing](https://chatbotglobal.com/plumbing/)
+- [Electrical](https://chatbotglobal.com/electrical/)
+- [Roofing](https://chatbotglobal.com/roofing/)
+- [Appliance repair](https://chatbotglobal.com/appliance-repair/)
+- [Garage door repair](https://chatbotglobal.com/garage-door-repair/)
+- [Handyman](https://chatbotglobal.com/handyman/)
+- [Locksmith](https://chatbotglobal.com/locksmith/)
+- [Pest control](https://chatbotglobal.com/pest-control/)
+- [Water damage restoration](https://chatbotglobal.com/water-damage-restoration/)
+- [House cleaning](https://chatbotglobal.com/house-cleaning/)
+- [Carpet cleaning](https://chatbotglobal.com/carpet-cleaning/)
+- [Window cleaning](https://chatbotglobal.com/window-cleaning/)
+- [Landscaping](https://chatbotglobal.com/landscaping/)
+- [Tree service](https://chatbotglobal.com/tree-service/)
+- [Pool service](https://chatbotglobal.com/pool-service/)
+- [Painting](https://chatbotglobal.com/painting/)
+- [Junk removal](https://chatbotglobal.com/junk-removal/)
+- [Moving](https://chatbotglobal.com/moving/)
+- [Auto detailing](https://chatbotglobal.com/auto-detailing/)
+
+Businesses outside this list can also get one.
+
+## Guides
+- [Contractor website not getting leads? 8 things to check](https://chatbotglobal.com/blog/website-not-getting-leads/)
+
+## Contact
+- Email: hello@chatbotglobal.com
+- Website: https://chatbotglobal.com/

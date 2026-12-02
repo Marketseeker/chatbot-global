@@ -1,22 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 72" width="960" height="216" role="img" aria-label="Chatbot Global">
-  <defs>
-    <linearGradient id="bg" x1="4" y1="4" x2="56" y2="66" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#14525C"/>
-      <stop offset="1" stop-color="#0A2B32"/>
-    </linearGradient>
-    <clipPath id="globe"><circle cx="32" cy="31" r="19"/></clipPath>
-  </defs>
-  <g transform="translate(0 2)">
-    <path d="M32 5C16.500 5 4 16.700 4 31.200c0 8.200 4 15.500 10.300 20.300L11 62.500c-.3 1 .8 1.700 1.600 1.100L25.200 56c2.200.4 4.400.6 6.800.6 15.500 0 28-11.700 28-26.200S47.500 5 32 5Z" fill="url(#bg)" transform="translate(0 -2)"/>
-    <g clip-path="url(#globe)" fill="none" stroke="#F4EFE6" stroke-width="1.800" stroke-linecap="round">
-      <circle cx="32" cy="31" r="19"/>
-      <ellipse cx="32" cy="31" rx="8.500" ry="19"/>
-      <path d="M13 31h38"/>
-      <path d="M16 22.500c10 3.500 22 3.500 32 0M16 39.500c10-3.500 22-3.500 32 0"/>
-    </g>
-    <circle cx="47.500" cy="16.500" r="5" fill="#FF7A59" stroke="#0A2B32" stroke-width="1.500"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 130" width="460" height="130" role="img" aria-label="Chatbot Global">
+  <!-- Speech Bubble Base -->
+  <path d="M72 14C37.758 14 10 39.52 10 71c0 15.17 6.453 28.952 16.968 39.152L19.5 125.5l19.83-6.61C49.042 124.677 60.168 128 72 128c34.242 0 62-25.52 62-57S106.242 14 72 14z" fill="#123E42"/>
+
+  <!-- Wireframe Globe -->
+  <g stroke="#FFFFFF" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="72" cy="71" r="35"/>
+    <ellipse cx="72" cy="71" rx="17" ry="35"/>
+    <line x1="72" y1="36" x2="72" y2="106"/>
+    <line x1="37" y1="71" x2="107" y2="71"/>
+    <path d="M43 53c8.5 4 18.5 6 29 6s20.5-2 29-6"/>
+    <path d="M43 89c8.5-4 18.5-6 29-6s20.5 2 29 6"/>
   </g>
-  <!-- wordmark -->
-  <text x="76" y="40" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" letter-spacing="-1" fill="#0A2B32">Chatbot</text>
-  <text x="77" y="59" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="7.500" fill="#FF7A59">GLOBAL</text>
+
+  <!-- Coral Notification Dot -->
+  <circle cx="111" cy="36" r="13.5" fill="#F47253" stroke="#123E42" stroke-width="4.5"/>
+
+  <!-- Wordmark: Chatbot -->
+  <text x="158" y="75" fill="#123E42" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="56" letter-spacing="-0.8">Chatbot</text>
+
+  <!-- Sub-label: GLOBAL -->
+  <text x="161" y="106" fill="#F47253" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="700" font-size="21" letter-spacing="8.5">GLOBAL</text>
 </svg>
