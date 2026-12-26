@@ -53,14 +53,14 @@
       fetch(HOOK, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({
         requestType: 'custom-demo', name: name, email: email, business: site, website: site, service: pickService(), canEdit: 'not sure',
         phone: '', smsConsent: false, smsConsentText: '', gbp: '', leadEmail: '',
-        notes: 'CUSTOM DEMO REQUEST. Build a private demo bot trained on this website and email the link. Not a sign-up.',
+        notes: form.getAttribute('data-notes') || 'CUSTOM DEMO REQUEST. Build a private demo bot trained on this website and email the link. Not a sign-up.',
         page: location.pathname, requestedAt: new Date().toISOString(), fax: form.fax.value,
         elapsedMs: Date.now() - loadedAt, turnstileToken: t })
       }).then(function (r) {
         if (r.status === 403) { var x = new Error('check'); x.check = true; throw x; }
         if (!r.ok) throw new Error('status ' + r.status);
         form.reset();
-        say('Got it. We’ll build your private demo and email the link to ' + email + '. Check your spam folder if it doesn’t show up.');
+        say((form.getAttribute('data-success') || 'Got it. We’ll build your private demo and email the link to') + ' ' + email + '. Check your spam folder if it doesn’t show up.');
         if (typeof gtag === 'function') gtag('event', 'custom_demo_request', { service: pickService() });
       }).catch(function (err) {
         say(err && err.check ? 'The security check didn’t go through. Please try sending again.' : 'Sorry, that didn’t go through. Please try again in a moment.', true);
