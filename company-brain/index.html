@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Company Knowledge in One Place | Chatbot Global</title>
+<link rel="canonical" href="https://chatbotglobal.com/company-brain/">
+<meta name="description" content="We organize what your business knows, so your team and your AI tools answer from the same information. A new service, set up for your company.">
+<link rel="icon" type="image/svg+xml" href="../brand_assets/chatbot-global-icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#0A2B32; --ink-700:#14525C; --ink-500:#3C6B73; --coral:#F2603C; --coral-600:#D9472A; --cream:#F4EFE6; --cream-50:#FBF8F2; --line:rgba(10,43,50,.14); }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:'DM Sans',system-ui,sans-serif; line-height:1.7; background:var(--cream); color:var(--ink); -webkit-font-smoothing:antialiased; }
+  header { border-bottom:1px solid rgba(10,43,50,.1); background:var(--cream-50); }
+  .bar { max-width:46rem; margin:0 auto; padding:1rem 1.25rem; display:flex; justify-content:space-between; align-items:center; }
+  .bar a { color:var(--ink); text-decoration:none; font-weight:600; }
+  .bar a:hover { color:var(--coral); }
+  main { max-width:46rem; margin:0 auto; padding:3rem 1.25rem 5rem; }
+  h1,h2 { font-family:'Fraunces',Georgia,serif; letter-spacing:-.03em; line-height:1.1; }
+  h1 { font-size:clamp(2.2rem,6vw,3.25rem); margin:0 0 .75rem; }
+  .lead { color:var(--ink-500); font-size:1.15rem; margin:0 0 1.5rem; }
+  .steps { list-style:none; padding:0; margin:0 0 2.25rem; display:grid; gap:.6rem; }
+  .steps li { display:flex; gap:.75rem; align-items:baseline; color:var(--ink-500); font-size:1.05rem; }
+  .steps b { flex:none; width:1.6rem; height:1.6rem; border-radius:50%; background:var(--coral); color:var(--ink); font-size:.85rem; display:inline-flex; align-items:center; justify-content:center; }
+  .card { background:var(--cream-50); border:1px solid var(--line); border-radius:24px; padding:2rem 1.5rem; box-shadow:0 1px 2px rgba(10,43,50,.04), 0 12px 32px -12px rgba(10,43,50,.18); }
+  @media (min-width:640px) { .card { padding:2.5rem; } }
+  .grid { display:grid; gap:1.1rem; }
+  @media (min-width:640px) { .two { grid-template-columns:1fr 1fr; } }
+  label, legend { display:block; font-weight:600; font-size:.95rem; margin-bottom:.35rem; }
+  .opt { font-weight:400; color:var(--ink-500); }
+  input[type=text], input[type=email], input[type=url], input[type=tel], select, textarea { width:100%; font:inherit; font-size:1rem; color:var(--ink); background:#fff; border:1px solid var(--line); border-radius:12px; padding:.8rem 1rem; transition:border-color .15s, box-shadow .15s; }
+  input:hover, select:hover, textarea:hover { border-color:rgba(10,43,50,.3); }
+  input:focus-visible, select:focus-visible, textarea:focus-visible { outline:none; border-color:var(--ink-700); box-shadow:0 0 0 3px rgba(242,96,60,.35); }
+  fieldset { border:0; padding:0; margin:0; }
+  .choices { display:flex; flex-wrap:wrap; gap:.5rem; }
+  .choices label { font-weight:500; margin:0; display:inline-flex; align-items:center; gap:.45rem; background:#fff; border:1px solid var(--line); border-radius:999px; padding:.5rem 1rem; cursor:pointer; }
+  .choices label:hover { border-color:rgba(10,43,50,.3); }
+  .choices input { accent-color:var(--coral); }
+  .choices label:has(input:checked) { border-color:var(--coral); background:#FFF1EC; }
+  .choices label:has(input:focus-visible) { box-shadow:0 0 0 3px rgba(242,96,60,.35); }
+  textarea { resize:vertical; min-height:6rem; line-height:1.5; }
+  .hint { color:var(--ink-500); font-size:.9rem; margin:.35rem 0 0; }
+  .check { display:flex; gap:.6rem; align-items:flex-start; font-weight:400; font-size:.88rem; line-height:1.5; color:var(--ink-500); margin:.65rem 0 0; cursor:pointer; }
+  .check input { flex:none; width:1.1rem; height:1.1rem; margin:.15rem 0 0; accent-color:var(--coral); cursor:pointer; }
+  .check a { color:var(--ink-700); }
+  .cf-turnstile { min-height:65px; margin:0 -8px; } /* widget is at least 300px wide */
+  @media (min-width:400px) { .cf-turnstile { margin:0; } }
+  .err { color:var(--coral-600); font-size:.9rem; font-weight:600; margin:.35rem 0 0; min-height:0; }
+  .hidden { display:none; }
+  .hp { position:absolute; left:-10000px; top:auto; width:1px; height:1px; overflow:hidden; }
+  button { font:inherit; font-weight:600; font-size:1.05rem; width:100%; border:0; border-radius:999px; padding:1rem 1.5rem; background:var(--coral); color:var(--ink); cursor:pointer; box-shadow:0 8px 20px -8px rgba(242,96,60,.7); transition:transform .15s, background-color .15s, color .15s; }
+  button:hover { background:var(--coral-600); color:var(--cream-50); }
+  button:active { transform:translateY(1px); }
+  button:focus-visible { outline:2px solid var(--ink); outline-offset:3px; }
+  button:disabled { opacity:.6; cursor:wait; }
+  .fine { color:var(--ink-500); font-size:.88rem; margin:1rem 0 0; text-align:center; }
+  .fine a { color:var(--ink-700); }
+  #status { margin:1rem 0 0; font-weight:600; text-align:center; }
+  .done { text-align:center; padding:1rem 0; }
+  .done h2 { font-size:1.9rem; margin:0 0 .5rem; }
+  .done p { color:var(--ink-500); font-size:1.05rem; margin:.5rem 0; }
+  :focus-visible { outline:2px solid #FF7A59; outline-offset:3px; }
+  footer { border-top:1px solid rgba(10,43,50,.1); background:var(--cream-50); text-align:center; padding:1.75rem 1.25rem; font-size:.9rem; color:var(--ink-500); }
+  footer a { color:var(--ink-500); }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-211HMVTFT8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  window['ga-disable-G-211HMVTFT8'] = !/(^|\.)chatbotglobal\.com$/.test(location.hostname);
+  gtag('config', 'G-211HMVTFT8');
+</script>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chatbotglobal.com/company-brain/">
+<meta property="og:title" content="Your Company Knowledge in One Place | Chatbot Global">
+<meta property="og:description" content="We organize what your business knows, so your team and your AI tools answer from the same information. A new service, set up for your company.">
+<meta property="og:image" content="https://chatbotglobal.com/brand_assets/company-brain-share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header><div class="bar"><a href="/">&larr; Chatbot Global</a><a href="/privacy/">Privacy</a></div></header>
+
+<main>
+  <h1>Your company's knowledge in one place, so your chatbot can answer customers the way you would</h1>
+  <p class="lead">What your business knows is often spread across files, emails and people's heads. We organize it, so your team and your AI tools answer from the same information.</p>
+  <p><a href="#ask" style="display:inline-block;background:var(--coral);color:var(--ink);font-weight:600;text-decoration:none;padding:1rem 1.75rem;border-radius:999px">Ask about it</a></p>
+
+  <h2>What you get</h2>
+  <ol class="steps">
+    <li><b>1</b><span>One organized set of files about your company: its history, services, people's roles and how you do things.</span></li>
+    <li><b>2</b><span>A private area for the owner, kept apart from what the team uses.</span></li>
+    <li><b>3</b><span>AI helpers set up to work from your information.</span></li>
+    <li><b>4</b><span>A simple routine for adding new information and approving it.</span></li>
+  </ol>
+
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><b>1</b><span>We talk with you about your company and who does what.</span></li>
+    <li><b>2</b><span>You send us the documents you want included.</span></li>
+    <li><b>3</b><span>We build it, and you check it for mistakes.</span></li>
+    <li><b>4</b><span>We show you how to use it and keep it current.</span></li>
+  </ol>
+
+  <div class="card">
+    <h2 style="margin-top:0">It can feed your chatbot</h2>
+    <p>Information you approve for the public can be used to fill your website chatbot's knowledge base. Private notes stay out of the chatbot.</p>
+    <h2>Good to know</h2>
+    <p>This is a new service and we're taking our first clients. Passwords and customer lists are left out. We set up every account in your name, so you own it all and nothing gets held hostage. We'll talk about your company before quoting a price.</p>
+  </div>
+
+  <div class="card" id="ask" style="margin-top:1.5rem;scroll-margin-top:1rem;position:relative">
+    <h2 style="margin-top:0">Ask about it</h2>
+    <p>Leave your details and we'll email you back. No obligation.</p>
+    <form class="grid" data-custom-demo data-service="Company brain" data-notes="COMPANY BRAIN INQUIRY. Not a chatbot demo. Email them to set up a talk about their company before quoting a price." data-success="Got it. We’ll email you about it at" novalidate>
+      <div><label for="cb-name">Your name</label><input id="cb-name" name="name" type="text" required autocomplete="name"></div>
+      <div><label for="cb-site">Your website</label><input id="cb-site" name="website" type="text" required autocomplete="url" inputmode="url" placeholder="yourbusiness.com"></div>
+      <div><label for="cb-email">Business email</label><input id="cb-email" name="email" type="email" required autocomplete="email" inputmode="email"></div>
+      <div data-cd-ts></div>
+      <div class="hp" aria-hidden="true"><label for="cb-fax">Fax number</label><input id="cb-fax" name="fax" type="text" tabindex="-1" autocomplete="off"></div>
+      <p data-cd-status role="status" aria-live="polite" style="margin:0"></p>
+      <button type="submit" data-cd-send>Ask about it</button>
+    </form>
+  </div>
+
+  <p style="text-align:center;margin-top:2rem">Questions? Email <a style="color:var(--ink-700)" href="mailto:hello@chatbotglobal.com">hello@chatbotglobal.com</a></p>
+</main>
+
+<footer>&copy; 2026 Chatbot Global &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a></footer>
+<script src="/custom-demo.js" defer></script>
+</body>
+</html>
