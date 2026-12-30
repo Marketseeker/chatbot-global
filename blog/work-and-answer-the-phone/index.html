@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can’t Work and Answer the Phone? Here’s What to Do</title>
+<link rel="canonical" href="https://chatbotglobal.com/blog/work-and-answer-the-phone/">
+<meta name="description" content="Missing calls while on a job? Compare voicemail, text-back, call-back blocks, and answering options for small service companies so you can pick what fits.">
+<link rel="icon" type="image/svg+xml" href="/brand_assets/chatbot-global-icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+  html { -webkit-font-smoothing: antialiased; }
+  body { font-family: 'DM Sans', system-ui, sans-serif; line-height: 1.7; background: #F4EFE6; color: #0A2B32; }
+  .font-display { letter-spacing: -0.03em; line-height: 1.04; font-variation-settings: 'opsz' 60; font-variant-numeric: lining-nums; }
+  h1.font-display { letter-spacing: -0.028em; }
+
+  /* grain overlay */
+  .grain::after {
+    content: ''; position: absolute; inset: 0; pointer-events: none; opacity: .5; mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .04 0 0 0 0 .17 0 0 0 0 .2 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  /* spring motion: transform + opacity only */
+  .spring { transition-property: transform, opacity; transition-duration: .4s; transition-timing-function: cubic-bezier(.34,1.56,.64,1); }
+  .lift:hover { transform: translateY(-3px); }
+  .lift:active { transform: translateY(0) scale(.98); }
+  .press:active { transform: scale(.96); }
+  :focus-visible { outline: 2px solid #FF7A59; outline-offset: 3px; border-radius: 10px; }
+
+  .reveal { opacity: 0; transform: translateY(18px); }
+  .reveal.in { opacity: 1; transform: none; transition: opacity .7s cubic-bezier(.22,1,.36,1), transform .9s cubic-bezier(.34,1.3,.64,1); }
+
+  .msg { animation: pop .45s cubic-bezier(.34,1.56,.64,1) both; transform-origin: bottom left; }
+  .msg.user { transform-origin: bottom right; }
+  .msg:nth-child(2) { animation-delay: .5s; } .msg:nth-child(3) { animation-delay: 1.1s; } .msg:nth-child(4) { animation-delay: 1.7s; } .msg:nth-child(5) { animation-delay: 2.3s; }
+  @keyframes pop { from { opacity: 0; transform: translateY(8px) scale(.94); } to { opacity: 1; transform: none; } }
+  .float { animation: float 7s ease-in-out infinite; }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+
+  /* FAQ */
+  details summary { list-style: none; }
+  details summary::-webkit-details-marker { display: none; }
+  details .chev { transition: transform .35s cubic-bezier(.34,1.56,.64,1); }
+  details[open] .chev { transform: rotate(45deg); }
+  @media (prefers-reduced-motion: reduce) { *, *::after { animation: none !important; transition: none !important; } .reveal { opacity: 1; transform: none; } }
+</style>
+<link rel="stylesheet" href="/scroll-effects.css">
+<style>
+  .article h2 { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: clamp(1.6rem, 3.2vw, 2.1rem); letter-spacing: -0.02em; line-height: 1.15; margin-top: 3.2rem; color: #0A2B32; scroll-margin-top: 6rem; }
+  .article h3 { font-weight: 600; font-size: 1.15rem; margin-top: 2rem; color: #0A2B32; }
+  .article p { margin-top: 1.1rem; color: #3C6B73; font-size: 1.075rem; }
+  .article p strong, .article li strong { color: #0A2B32; }
+  .article ul, .article ol { margin-top: 1.1rem; padding-left: 1.3rem; color: #3C6B73; font-size: 1.075rem; }
+  .article ul { list-style: disc; } .article ol { list-style: decimal; }
+  .article li { margin-top: .5rem; padding-left: .25rem; }
+  .article li::marker { color: #F2603C; }
+  .article a { color: #0A2B32; font-weight: 600; text-decoration: underline; text-decoration-color: #FF7A59; text-decoration-thickness: 2px; text-underline-offset: 4px; border-radius: 4px; }
+  .article a:hover { color: #F2603C; }
+  .article a:active { color: #F2603C; }
+  .article table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+  .article th { text-align: left; font-weight: 600; color: #0A2B32; background: #EAE3D5; padding: .75rem 1rem; }
+  .article td { vertical-align: top; color: #3C6B73; padding: .75rem 1rem; border-top: 1px solid rgba(10,43,50,.1); }
+  .article td:first-child { font-weight: 600; color: #0A2B32; white-space: nowrap; }
+  @media (max-width: 640px) {
+    .article thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+    .article table, .article tbody, .article tr, .article td { display: block; width: 100%; }
+    .article tr { padding: .9rem 1rem; border-top: 1px solid rgba(10,43,50,.1); }
+    .article tr:first-child { border-top: 0; }
+    .article td { border: 0; padding: .15rem 0; }
+    .article td:first-child { white-space: normal; font-size: 1rem; }
+    .article td[data-label]::before { content: attr(data-label) ": "; font-weight: 600; color: #0A2B32; }
+  }
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "I Can’t Work and Answer the Phone at the Same Time. What Should I Do?",
+   "description": "Missing calls while on a job? Compare voicemail, text-back, call-back blocks, and answering options for small service companies so you can pick what fits.",
+   "image": "https://chatbotglobal.com/brand_assets/blog/carpet-cleaner-missed-call.webp",
+   "datePublished": "2026-12-30",
+   "dateModified": "2026-12-30",
+   "mainEntityOfPage": "https://chatbotglobal.com/blog/work-and-answer-the-phone/",
+   "author": {
+    "@type": "Organization",
+    "name": "Chatbot Global",
+    "url": "https://chatbotglobal.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Chatbot Global",
+    "url": "https://chatbotglobal.com/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://chatbotglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://chatbotglobal.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Work and answer the phone",
+     "item": "https://chatbotglobal.com/blog/work-and-answer-the-phone/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I need a brand-new business phone number?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. You keep the number you already have on your truck and business cards."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will my regular customers get annoyed if they don’t get me?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually not, as long as you explain why you missed them and call back when you said you would. Most people respect a tradesperson who is focused on the job in front of them."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What about spam calls?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Don’t want to deal with spam calls? We can help with that. Our AI phone receptionist screens your calls, so you’re only alerted about real customers."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I stop using voicemail altogether?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Only if you have another backup turned on. You always want callers to have a way to leave their details when you cannot talk."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-211HMVTFT8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  window['ga-disable-G-211HMVTFT8'] = !/(^|\.)chatbotglobal\.com$/.test(location.hostname);
+  gtag('config', 'G-211HMVTFT8');
+</script>
+<link rel="stylesheet" href="/styles.css">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chatbotglobal.com/blog/work-and-answer-the-phone/">
+<meta property="og:title" content="Can’t Work and Answer the Phone? Here’s What to Do">
+<meta property="og:description" content="Missing calls while on a job? Compare voicemail, text-back, call-back blocks, and answering options for small service companies so you can pick what fits.">
+<meta property="og:image" content="https://chatbotglobal.com/brand_assets/blog/carpet-cleaner-missed-call.webp">
+<meta property="og:image:width" content="1344">
+<meta property="og:image:height" content="756">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="antialiased">
+<span data-sc-progress aria-hidden="true"></span>
+
+<!-- NAV -->
+<header class="fixed inset-x-0 top-0 z-40">
+  <div class="mx-auto mt-4 flex max-w-6xl items-center justify-between rounded-full border border-ink/10 bg-cream-50/80 px-4 py-2.5 shadow-raised backdrop-blur-xl sm:px-6" style="width:calc(100% - 2rem)">
+    <a href="/" class="spring press flex items-center gap-2.5 rounded-full">
+      <svg viewBox="0 0 64 64" class="h-9 w-9" aria-hidden="true">
+        <defs>
+          <linearGradient id="nbg" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#14525C"/><stop offset="1" stop-color="#0A2B32"/></linearGradient>
+          <clipPath id="ng"><circle cx="32" cy="29" r="19"/></clipPath>
+        </defs>
+        <path d="M32 3C16.5 3 4 14.7 4 29.2c0 8.2 4 15.5 10.3 20.3L11 60.5c-.3 1 .8 1.7 1.6 1.1L25.2 54c2.2.4 4.4.6 6.8.6 15.5 0 28-11.7 28-26.200S47.500 3 32 3Z" fill="url(#nbg)"/>
+        <g clip-path="url(#ng)" fill="none" stroke="#F4EFE6" stroke-width="1.8" stroke-linecap="round"><circle cx="32" cy="29" r="19"/><ellipse cx="32" cy="29" rx="8.5" ry="19"/><path d="M13 29h38M16 20.5c10 3.5 22 3.5 32 0M16 37.5c10-3.5 22-3.5 32 0"/></g>
+        <circle cx="47.5" cy="14.5" r="5" fill="#FF7A59" stroke="#0A2B32" stroke-width="1.5"/>
+      </svg>
+      <span class="leading-none"><span class="font-display block text-[19px] font-bold tracking-tight">Chatbot</span><span class="block text-[8.5px] font-semibold uppercase tracking-[.42em] text-coral-600">Global</span></span>
+    </a>
+    <nav class="hidden items-center gap-1 md:flex" aria-label="Primary">
+      <a href="/" class="rounded-full px-4 py-2 text-sm font-medium text-ink-700 hover:bg-ink/5 hover:text-ink active:bg-ink/10">Home</a>
+      <a href="/#industries" class="rounded-full px-4 py-2 text-sm font-medium text-ink-700 hover:bg-ink/5 hover:text-ink active:bg-ink/10">Who it's for</a>
+      <a href="/blog/" class="rounded-full px-4 py-2 text-sm font-medium text-ink-700 hover:bg-ink/5 hover:text-ink active:bg-ink/10">Blog</a>
+    </nav>
+    <div class="flex shrink-0 items-center gap-2">
+      <a href="/get-started/" class="spring lift shrink-0 whitespace-nowrap rounded-full bg-ink px-5 py-2.5 text-sm font-semibold text-cream-50 shadow-raised hover:bg-ink-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-coral focus-visible:ring-offset-2 focus-visible:ring-offset-cream-50 active:bg-ink">Start my free 14 days</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="grain relative overflow-hidden pt-32 pb-14 sm:pt-40" style="background:
+  radial-gradient(60rem 36rem at 88% 8%, rgba(255,122,89,.20), transparent 60%),
+  radial-gradient(48rem 32rem at 4% 30%, rgba(20,82,92,.16), transparent 62%), #F4EFE6;">
+  <div class="relative z-10 mx-auto max-w-3xl px-5">
+    <nav aria-label="Breadcrumb" class="reveal">
+      <ol class="flex flex-wrap items-center gap-2 text-[13px] font-medium text-ink-500">
+        <li><a href="/" class="rounded hover:text-ink active:text-coral-600">Home</a></li>
+        <li aria-hidden="true" class="text-ink-300">/</li>
+        <li><a href="/blog/" class="rounded hover:text-ink active:text-coral-600">Blog</a></li>
+        <li aria-hidden="true" class="text-ink-300">/</li>
+        <li aria-current="page" class="text-ink">Work and answer the phone</li>
+      </ol>
+    </nav>
+    <h1 class="font-display mt-6 text-[clamp(2.3rem,5.4vw,3.9rem)] font-semibold text-ink">I Can’t Work and Answer the Phone at the Same Time. <em class="not-italic text-coral-600">What Should I Do?</em></h1>
+    <p class="mt-5 text-sm font-medium text-ink-500">By Chatbot Global · 30 December 2026 · 6 minute read</p>
+    </div>
+</section>
+
+<article class="article mx-auto max-w-3xl px-5 pb-8">
+<p>You do not need to pick up every call while you are holding a wrench, running a wand, or up on a ladder. Pick one simple backup plan for the calls you miss—whether that is a clearer voicemail, an automatic text, or someone else answering—and stick to it. The goal is to stop losing your focus on the job you are already paid to do, while still giving callers a clear next step.</p>
+<figure class="mt-10"><img src="/brand_assets/blog/carpet-cleaner-missed-call.webp" srcset="/brand_assets/blog/carpet-cleaner-missed-call-720.webp 720w, /brand_assets/blog/carpet-cleaner-missed-call.webp 1344w" sizes="(max-width: 768px) 92vw, 728px" width="1344" height="756" alt="A carpet cleaner works in a living room with both hands busy while an incoming call lights up a phone on a side table" class="w-full rounded-3xl shadow-floating" style="height:auto"></figure>
+<h2>Why This Is Hard</h2>
+<p>Stopping in the middle of a job to answer the phone slows everything down. You have to take off your gloves, step away from the noise, find a pen, and try to keep your head in two places at once. It is also rude to the customer whose house you are standing in.</p>
+<p>At the same time, some people calling for HVAC, plumbing, roofing, or carpet cleaning will not wait. If their pipe is leaking or their AC is out in the middle of July, they are going to call the next number on the list if nobody picks up.</p>
+<p>Still, let’s be fair about this. Some small owners do just fine with voicemail and a solid promise to call back. If most of your work comes from repeat customers or referrals who already trust you, they will usually leave a message and wait a couple of hours.</p>
+<h2>Your Options (The Good and the Bad)</h2>
+<p>There is no single right answer here. Every option has a trade-off.</p>
+<h3>A better voicemail greeting</h3>
+<ul><li><strong>The good:</strong> It is free and takes two minutes to set up. Telling people exactly when you will call back keeps them from guessing.</li><li><strong>The bad:</strong> A lot of callers hang up as soon as they hear a voicemail beep, especially if they are calling someone new.</li></ul>
+<h3>A missed-call text back</h3>
+<ul><li><strong>The good:</strong> When you miss a call, an app or phone service can automatically text them back. Most people will answer a text even if they won’t leave a voicemail.</li><li><strong>The bad:</strong> You still have to read and reply to those texts when you get a break, and older customers sometimes prefer a real voice.</li></ul>
+<h3>Set times to return calls</h3>
+<ul><li><strong>The good:</strong> You work in peace and handle all your phone calls at once—say, during lunch and right after you wrap up for the day.</li><li><strong>The bad:</strong> Urgent calls will still slip away while you are busy, and it takes discipline not to check your phone every ten minutes.</li></ul>
+<h3>Someone in the family or office</h3>
+<ul><li><strong>The good:</strong> A real person who knows your business, your pricing, and your schedule can answer questions and book jobs right away.</li><li><strong>The bad:</strong> It costs money if you hire part-time help, and asking a spouse or family member to do it can wear thin fast if the phone rings all day.</li></ul>
+<h3>A live answering service for contractors</h3>
+<ul><li><strong>The good:</strong> A real person answers every call you miss, 24/7, and takes down the details so you can look at them later.</li><li><strong>The bad:</strong> Operators read from a script and do not actually know your trade. It also gets expensive if you get a lot of short calls or spam.</li></ul>
+<h3>An AI phone receptionist</h3>
+<ul><li><strong>The good:</strong> It picks up right away, day or night, asks the basic questions, and sends you a neat summary without charging you like a full-time employee. For example, ours—Chatbot Global—offers an <a href="/ai-phone-answering-service/">AI phone receptionist</a> that answers the call, takes the caller’s name, number, and job details, and sends you a summary. It is separate from our website chatbot, and the price depends on how many calls you get.</li><li><strong>The bad:</strong> It is not a human being. Some callers simply do not like talking to an automated voice and might hang up anyway.</li></ul>
+<h2>How to Choose</h2>
+<p>You don’t need the most expensive setup. Just look at two things: how many calls you miss and how urgent your jobs are.</p>
+<ul><li><strong>Low missed calls, non-urgent work (like routine carpet cleaning or planned roof quotes):</strong> A better voicemail greeting, a text back, and two set call-back times a day are usually plenty.</li><li><strong>High missed calls, urgent work (like emergency plumbing or HVAC repair):</strong> If people won’t wait two hours for a call back, you need someone—or something—picking up when you can’t. That usually means part-time help, a live answering service for contractors, or an AI receptionist.</li></ul>
+<h2>What You Can Do Today for Free</h2>
+<p>Before you spend a dime, fix your voicemail and keep a quick text saved in your phone’s notes or keyboard shortcuts. You can copy and paste both of these.</p>
+<p><strong>Voicemail greeting:</strong></p>
+<blockquote class="rounded-2xl border border-ink/10 bg-cream-50 px-6 shadow-raised" style="margin-top:.9rem;padding-top:.1rem;padding-bottom:1.3rem"><p>“Hi, you’ve reached [Your Name] at [Company Name]. I’m out on a job right now and can’t get to the phone safely. Please leave your name, number, and what you need help with—or just send that same info in a text to this number. I return calls at [12:00 PM] and [5:00 PM] every day. Talk to you soon.”</p></blockquote>
+<p><strong>Follow-up text message:</strong></p>
+<blockquote class="rounded-2xl border border-ink/10 bg-cream-50 px-6 shadow-raised" style="margin-top:.9rem;padding-top:.1rem;padding-bottom:1.3rem"><p>“Hi, this is [Your Name] with [Company Name]. Sorry I missed your call—I’m working on a job right now. Text me what you need help with and your address or zip code, and I’ll get back to you by [Time].”</p></blockquote>
+<h2>Keep Your Number and Answer When You Can</h2>
+<p>You do not have to give up your phone number or let someone else take every call. Your phone rings like normal first. If you’re on a job and can’t answer, our AI phone receptionist picks up, takes the caller’s name, number, and job details, and sends you a summary.</p>
+<p>Want to hear it for yourself? <a href="/ai-phone-answering-service/#request">Request a voice demo</a> and try it with the questions your customers ask.</p>
+<h2 id="faq">Frequently Asked Questions</h2>
+<div class="mt-6 space-y-3"><details class="group rounded-2xl border border-ink/10 bg-cream-50 shadow-raised"><summary class="flex cursor-pointer items-center justify-between gap-4 rounded-2xl px-6 py-5 font-semibold text-ink hover:bg-white active:bg-cream-200">Do I need a brand-new business phone number?<span class="chev text-2xl font-normal leading-none text-coral-600" aria-hidden="true">+</span></summary><p class="!mt-0 px-6 pb-6">No. You keep the number you already have on your truck and business cards.</p></details>
+<details class="group rounded-2xl border border-ink/10 bg-cream-50 shadow-raised"><summary class="flex cursor-pointer items-center justify-between gap-4 rounded-2xl px-6 py-5 font-semibold text-ink hover:bg-white active:bg-cream-200">Will my regular customers get annoyed if they don’t get me?<span class="chev text-2xl font-normal leading-none text-coral-600" aria-hidden="true">+</span></summary><p class="!mt-0 px-6 pb-6">Usually not, as long as you explain why you missed them and call back when you said you would. Most people respect a tradesperson who is focused on the job in front of them.</p></details>
+<details class="group rounded-2xl border border-ink/10 bg-cream-50 shadow-raised"><summary class="flex cursor-pointer items-center justify-between gap-4 rounded-2xl px-6 py-5 font-semibold text-ink hover:bg-white active:bg-cream-200">What about spam calls?<span class="chev text-2xl font-normal leading-none text-coral-600" aria-hidden="true">+</span></summary><p class="!mt-0 px-6 pb-6">Don’t want to deal with spam calls? We can help with that. Our AI phone receptionist screens your calls, so you’re only alerted about real customers.</p></details>
+<details class="group rounded-2xl border border-ink/10 bg-cream-50 shadow-raised"><summary class="flex cursor-pointer items-center justify-between gap-4 rounded-2xl px-6 py-5 font-semibold text-ink hover:bg-white active:bg-cream-200">Should I stop using voicemail altogether?<span class="chev text-2xl font-normal leading-none text-coral-600" aria-hidden="true">+</span></summary><p class="!mt-0 px-6 pb-6">Only if you have another backup turned on. You always want callers to have a way to leave their details when you cannot talk.</p></details>
+</div>
+
+<!-- AUTHOR -->
+  <div class="mt-14 flex items-start gap-4 rounded-3xl border border-ink/10 bg-cream-50 p-6 shadow-raised">
+    <img src="/brand_assets/chatbot-global-avatar.webp" alt="" width="48" height="48" class="h-12 w-12 shrink-0 rounded-full object-cover" loading="lazy">
+    <div>
+      <p class="!mt-0 font-semibold text-ink">Written by Chatbot Global</p>
+      <p class="!mt-1 text-[15px]">We build website chatbots for service companies in 20 trades, from HVAC and plumbing to pool service and tree work. Based in Texas.</p>
+    </div>
+  </div>
+</article>
+
+<!-- CTA -->
+<section id="cta" class="scroll-mt-20 px-5 pb-24 pt-10 sm:pb-32">
+  <div class="grain reveal relative mx-auto max-w-6xl overflow-hidden rounded-[32px] px-8 py-16 text-center shadow-floating sm:px-16 sm:py-20" style="background:
+    radial-gradient(40rem 22rem at 85% 0%, rgba(255,122,89,.38), transparent 65%),
+    radial-gradient(34rem 20rem at 0% 100%, rgba(60,107,115,.85), transparent 65%), #0A2B32;">
+    <div class="relative z-10">
+      <h2 class="font-display mx-auto max-w-3xl text-4xl font-semibold text-cream-50 sm:text-5xl">Request a Voice Demo</h2>
+<p class="mx-auto mt-5 max-w-xl text-lg text-cream/75">Want to hear how an AI phone receptionist handles real questions for your trade? Leave your details and we will send a private demo line to test.</p>
+<a href="/ai-phone-answering-service/#request" data-sc-magnet="0.26" class="spring press mt-9 inline-block rounded-full bg-coral px-7 py-3.5 text-[15px] font-semibold text-ink shadow-coral hover:bg-coral-600 hover:text-cream-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cream-50 focus-visible:ring-offset-2 focus-visible:ring-offset-ink active:bg-coral-600">Request a Voice Demo</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="border-t border-ink/10 bg-cream-50">
+  <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 px-5 py-10 sm:flex-row">
+    <a href="/" class="spring press rounded" aria-label="Chatbot Global home"><img src="/brand_assets/chatbot-global-logo.svg" alt="Chatbot Global" width="141" height="40" class="h-10 w-auto"></a>
+    <nav class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-ink-500" aria-label="Footer">
+      <a href="/" class="rounded hover:text-ink active:text-coral-600">Home</a>
+      <a href="/get-started/" class="rounded hover:text-ink active:text-coral-600">Get started</a>
+      <a href="/blog/" class="rounded hover:text-ink active:text-coral-600">Blog</a>
+      <a href="/privacy/" class="rounded hover:text-ink active:text-coral-600">Privacy</a>
+      <a href="/terms/" class="rounded hover:text-ink active:text-coral-600">Terms</a>
+      <a href="mailto:hello@chatbotglobal.com" class="rounded hover:text-ink active:text-coral-600">hello@chatbotglobal.com</a>
+    </nav>
+    <p class="text-sm text-ink-500">© 2026 Chatbot Global</p>
+  </div>
+</footer>
+
+<script src="/scrollcraft.js"></script>
+<!-- Live assistant: the Chatbot Global assistant, for owners reading the blog -->
+<script src="https://platform.simplebotinstall.com/w/chat_plugin.js" data-bot-id="3791"></script>
+<script>ScrollCraft.mount(document.body);</script>
+<script>
+  // Scroll reveals
+  const io = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll('.reveal').forEach((el, i) => { el.style.transitionDelay = (i % 4) * 70 + 'ms'; io.observe(el); });
+</script>
+<script>
+  // "Chat with our assistant" buttons open the corner chat. The widget has no public API, so click
+  // its launcher inside its shadow root, and only when the chat window isn't already open.
+  function openChat(tries) {
+    var host = document.getElementById('widget-chat-host');
+    var sr = host && host.shadowRoot;
+    var launcher = sr && sr.querySelector('.chat-launcher');
+    if (!launcher) { if ((tries || 0) < 25) setTimeout(function () { openChat((tries || 0) + 1); }, 200); return; }
+    if (!sr.querySelector('.chat-window--open')) launcher.click();
+  }
+  document.querySelectorAll('[data-open-chat]').forEach(function (b) {
+    b.addEventListener('click', function (e) { e.preventDefault(); openChat(0); });
+  });
+</script>
+</body>
+</html>
